@@ -344,7 +344,7 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 
 ## 📬 Contact
 
-Your Name – [GitHub](https://github.com/Elthiero) – [LinkedIn](https://linkedin.com/in/thierry-donambi/)
+Thierry Donambi – [GitHub](https://github.com/Elthiero) – [LinkedIn](https://linkedin.com/in/thierry-donambi/)
 
 ---
 
