@@ -199,7 +199,9 @@ GRANT USAGE, SELECT ON SEQUENCE fraud_predictions_id_seq TO fraud_user;
 \q
 ```
 
-### 7. Start Kafka (KRaft mode)
+### 7. Start Kafka (KRaft mode – no ZooKeeper)
+
+Kafka 4.2+ uses **KRaft** to manage metadata internally, eliminating the need for a separate ZooKeeper service.
 
 **Linux/macOS:**
 
