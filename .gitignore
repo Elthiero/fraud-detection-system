@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Logs and databases
+logs/
+*.log
+*.db
+*.sqlite3
+
+# Model files (if you want to track them, you can remove the line)
+# models/*.pkl   #keep models in git
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Spark temporary files
+/spark-warehouse/
+/metastore_db/
+/tmp/
+blockmgr-*
+/tmp/kraft-combined-logs
+/tmp/temporary-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/*.csv
+!data/data_for_api.csv   
+
+# Notebooks output (optional)
+notebooks/.ipynb_checkpoints/
